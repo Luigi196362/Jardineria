@@ -1,0 +1,28 @@
+.tarjeta{
+    background-color: rgb(187, 213, 131);
+    display: grid;
+    grid-template-rows: 90% 10%;
+    width: 25vw;
+    height: 20vw;
+    border-radius: 10px ;
+}
+
+.tarjeta_imagen{
+    justify-self: center;
+    align-self: center;
+    height: 90%;
+        
+}
+
+.tarjeta_nombre{
+    text-align: center;
+    color: white;
+    font-weight: bolder;
+    background-color: rgb(146, 199, 32);
+}
+
+/*
+.tarjeta:hover{
+    transform: scale(1.01);    
+}
+*/

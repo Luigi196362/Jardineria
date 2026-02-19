@@ -1,0 +1,41 @@
+header {
+    background-color: rgb(125, 202, 0);
+    box-shadow: 0px 0px 20px 10px rgba(0, 0, 0, 0.51);
+    position: sticky;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+    height: 10vh;
+    top: 0;
+}
+
+
+
+/*header:hover{
+    height: 11vh;
+}*/
+
+header label{
+    padding-left: 2vw;
+    font-weight: bolder;
+}
+
+.header-link{
+    color: white;
+    text-decoration: none;
+}
+header nav ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+header nav ul li {
+    list-style: none;
+}
+
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+}

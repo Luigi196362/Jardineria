@@ -1,0 +1,67 @@
+.contact-container {
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .contact-heading {
+    font-size: 2.5em;
+    color: #2d572c;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .contact-info ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .contact-info li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1em;
+    color: #333;
+    margin: 10px 0;
+  }
+  
+  .contact_icono {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    fill: #4b7a47;
+  }
+  
+  .map-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .google-map {
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  @media (max-width: 768px) {
+    .contact-heading {
+      font-size: 2em;
+    }
+  
+    .contact-info li {
+      font-size: 1em;
+    }
+  
+    .google-map {
+      height: 350px;
+    }
+  }
+  

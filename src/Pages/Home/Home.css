@@ -1,0 +1,60 @@
+.tarjetas{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+.tarjetas .tarjeta{
+    margin-top: 10px;
+    /*view-timeline-name: --reveal;
+    animation-name: show;
+    animation-fill-mode: both;
+    animation-timeline: --reveal;
+    animation-range: entry 25% cover 50%;*/
+}
+
+
+@keyframes show {
+    from{
+        opacity: 0;
+        scale: 10%;
+    }
+    to{
+        opacity: 1;
+        scale: 100%;
+    }
+}
+
+.Parrafo .parrafo{
+    margin-top: 10px;
+    
+}
+
+
+.banner{
+width: 100%;
+filter: blur(5px);
+position: relative;
+z-index: -2;
+
+}
+
+.banner_container{
+    height: 40vh;
+    position: relative;
+    z-index: -3;
+    overflow: hidden;
+    text-align: center;
+    background-color: black;
+}
+
+.h1_banner{
+    color: white;
+    text-align: center;
+    position: absolute;
+    z-index: -1;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
